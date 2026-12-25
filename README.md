@@ -4,6 +4,12 @@ A just-for-fun interactive site: spinning cubes made entirely of special charact
 
 It started as an experiment: a playful way to test how well an AI coding assistant ([Claude Code](https://claude.com/claude-code)) can take a loose idea and turn it into something real, and to have fun doing it. There's no deeper purpose than that.
 
+## Play it
+
+**https://cube-game-jh0e.onrender.com**
+
+It runs on a free host that sleeps when nobody is around, so the first visit after a quiet spell can take up to a minute to wake up. The page says "CONNECTING TO GAME SERVER..." while it does.
+
 ## What it does
 
 - A robotic voice welcomes you, then asks how many cubes you want.
